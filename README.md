@@ -21,20 +21,6 @@ It exposes the model as a REST API using **FastAPI** and provides a user-friendl
 - Display predicted digit and probability distribution in a clean UI.
 - Removed JSON upload and manual grid input for a simpler user experience.
 
-## 📂 Project Structure
-
-MLOps-Lab1/
-├── models/
-│   └── digits_model.pkl        # Saved trained model
-├── src/
-│   ├── train.py                # Script to train and save model
-│   ├── predict.py              # Prediction utilities (load & run model)
-│   ├── schemas.py              # Pydantic models for request/response
-│   ├── main.py                 # FastAPI backend with endpoints
-│   └── Dashboard.py            # Streamlit frontend
-├── requirements.txt            # Dependencies
-└── README.md                   # Project documentation
-
 ## ⚙️ Setup Instructions
 
 ### 1) Clone Repository & Install Dependencies

@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from PIL import Image
 from sklearn.datasets import load_digits
 
-FASTAPI_BACKEND = "http://localhost:8000"  # adjust if running remotely
+FASTAPI_BACKEND = "http://localhost:8000"
 
 st.set_page_config(
     page_title="Digits Classifier Dashboard",
